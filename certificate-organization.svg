@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Sertifikat organisasi</title>
+  <rect width="900" height="620" fill="#14323b"/>
+  <rect x="50" y="50" width="800" height="520" rx="10" fill="#fffdf8"/>
+  <path d="M50 172h800v-72c0-28-22-50-50-50H100c-28 0-50 22-50 50Z" fill="#0f8b8d"/>
+  <text x="450" y="126" text-anchor="middle" font-family="Segoe UI, Arial" font-size="44" font-weight="800" fill="#fff">PIAGAM PENGHARGAAN</text>
+  <text x="450" y="248" text-anchor="middle" font-family="Segoe UI, Arial" font-size="32" fill="#172026">Pengalaman Organisasi HMP</text>
+  <text x="450" y="318" text-anchor="middle" font-family="Segoe UI, Arial" font-size="52" font-weight="800" fill="#f45d48">Nia Khairul Nisa</text>
+  <rect x="170" y="394" width="250" height="12" rx="6" fill="#f6c445"/>
+  <rect x="480" y="394" width="250" height="12" rx="6" fill="#f6c445"/>
+  <circle cx="450" cy="462" r="52" fill="#f45d48"/>
+  <text x="450" y="476" text-anchor="middle" font-family="Segoe UI, Arial" font-size="30" font-weight="800" fill="#fff">HMP</text>
+</svg>

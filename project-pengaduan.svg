@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Preview aplikasi pengaduan desa</title>
+  <rect width="900" height="620" fill="#f7fbf9"/>
+  <rect x="90" y="90" width="720" height="440" rx="14" fill="#fff" stroke="#d7e6e1" stroke-width="8"/>
+  <rect x="90" y="90" width="720" height="72" rx="14" fill="#0f8b8d"/>
+  <circle cx="138" cy="126" r="12" fill="#f6c445"/>
+  <circle cx="178" cy="126" r="12" fill="#f45d48"/>
+  <rect x="142" y="220" width="220" height="220" rx="10" fill="#f45d48"/>
+  <path d="M192 290h120M192 342h80M192 394h132" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <rect x="418" y="226" width="296" height="34" rx="8" fill="#e7e1d8"/>
+  <rect x="418" y="300" width="230" height="34" rx="8" fill="#e7e1d8"/>
+  <rect x="418" y="374" width="270" height="34" rx="8" fill="#e7e1d8"/>
+  <text x="450" y="576" text-anchor="middle" font-family="Segoe UI, Arial" font-size="38" font-weight="800" fill="#172026">Pengaduan Desa</text>
+</svg>

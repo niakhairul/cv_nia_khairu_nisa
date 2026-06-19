@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi profil Nia Khairul Nisa</title>
+  <desc id="desc">Ilustrasi potret profesional untuk web CV.</desc>
+  <rect width="720" height="900" fill="#f6c445"/>
+  <path d="M0 635C102 572 185 553 295 596c101 39 202 111 425 33v271H0Z" fill="#0f8b8d"/>
+  <path d="M0 0h720v180C577 101 462 88 348 123 214 164 126 159 0 94Z" fill="#f45d48"/>
+  <circle cx="360" cy="276" r="118" fill="#172026"/>
+  <path d="M258 298c18-98 185-99 204 0 8 45-16 91-58 113h-88c-42-22-66-68-58-113Z" fill="#f7c8a7"/>
+  <path d="M244 298c31-111 190-118 235-8-76-2-127-35-172-82-18 42-38 70-63 90Z" fill="#172026"/>
+  <path d="M240 662c22-139 68-211 120-211s98 72 120 211Z" fill="#fffdf8"/>
+  <path d="M176 745c25-184 83-284 184-284s159 100 184 284Z" fill="#f45d48"/>
+  <path d="M288 457l72 92 72-92v-66H288Z" fill="#f7c8a7"/>
+  <circle cx="314" cy="315" r="10" fill="#172026"/>
+  <circle cx="407" cy="315" r="10" fill="#172026"/>
+  <path d="M326 366c20 19 49 19 69 0" fill="none" stroke="#172026" stroke-width="9" stroke-linecap="round"/>
+  <rect x="92" y="698" width="536" height="84" rx="8" fill="#fffdf8"/>
+  <text x="360" y="750" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="800" fill="#172026">Nia Khairul Nisa</text>
+</svg>

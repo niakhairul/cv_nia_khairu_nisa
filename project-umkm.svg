@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Preview web katalog UMKM</title>
+  <rect width="900" height="620" fill="#fff7e2"/>
+  <rect x="120" y="102" width="660" height="392" rx="14" fill="#fff" stroke="#e7e1d8" stroke-width="8"/>
+  <rect x="120" y="102" width="660" height="84" rx="14" fill="#f45d48"/>
+  <rect x="170" y="234" width="150" height="158" rx="10" fill="#f6c445"/>
+  <rect x="374" y="234" width="150" height="158" rx="10" fill="#0f8b8d"/>
+  <rect x="578" y="234" width="150" height="158" rx="10" fill="#5aa469"/>
+  <circle cx="245" cy="288" r="32" fill="#fff"/>
+  <circle cx="449" cy="288" r="32" fill="#fff"/>
+  <circle cx="653" cy="288" r="32" fill="#fff"/>
+  <rect x="190" y="420" width="520" height="30" rx="8" fill="#e7e1d8"/>
+  <text x="450" y="558" text-anchor="middle" font-family="Segoe UI, Arial" font-size="38" font-weight="800" fill="#172026">Web Katalog UMKM</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Preview sistem pinjam aset kampus</title>
+  <rect width="900" height="620" fill="#fffdf8"/>
+  <rect x="118" y="106" width="664" height="388" rx="12" fill="#172026"/>
+  <rect x="154" y="146" width="592" height="308" rx="8" fill="#ffffff"/>
+  <rect x="190" y="190" width="190" height="88" rx="8" fill="#0f8b8d"/>
+  <rect x="418" y="190" width="292" height="32" rx="7" fill="#e7e1d8"/>
+  <rect x="418" y="246" width="238" height="32" rx="7" fill="#e7e1d8"/>
+  <rect x="190" y="320" width="520" height="32" rx="7" fill="#f6c445"/>
+  <rect x="190" y="378" width="430" height="32" rx="7" fill="#f45d48"/>
+  <text x="450" y="558" text-anchor="middle" font-family="Segoe UI, Arial" font-size="38" font-weight="800" fill="#172026">Pinjam Aset Kampus</text>
+</svg>

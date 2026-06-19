@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title">
+  <title id="title">Preview aplikasi posyandu balita</title>
+  <rect width="900" height="620" fill="#edf8f2"/>
+  <circle cx="230" cy="254" r="116" fill="#f6c445"/>
+  <circle cx="670" cy="254" r="116" fill="#0f8b8d"/>
+  <rect x="180" y="188" width="540" height="280" rx="18" fill="#fff" stroke="#d7e6e1" stroke-width="8"/>
+  <path d="M450 245v126M387 308h126" stroke="#f45d48" stroke-width="34" stroke-linecap="round"/>
+  <rect x="242" y="408" width="416" height="26" rx="8" fill="#e7e1d8"/>
+  <text x="450" y="558" text-anchor="middle" font-family="Segoe UI, Arial" font-size="38" font-weight="800" fill="#172026">Posyandu Balita</text>
+</svg>
